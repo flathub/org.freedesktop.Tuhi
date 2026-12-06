@@ -1,7 +1,7 @@
 {
     "app-id": "org.freedesktop.Tuhi",
     "runtime": "org.gnome.Platform",
-    "runtime-version": "49",
+    "runtime-version": "51",
     "sdk": "org.gnome.Sdk",
     "command": "tuhi",
     "finish-args": [
@@ -16,6 +16,9 @@
         {
             "name": "pyxdg",
             "buildsystem": "simple",
+            "build-commands": [
+                "pip3 install --no-index --find-links=\"file://${PWD}\" --prefix=${FLATPAK_DEST} --no-build-isolation ."
+            ],
             "sources": [
                 {
                     "type": "git",
@@ -23,28 +26,28 @@
                     "tag": "rel-0.27",
                     "commit": "f097a66923a65e93640c48da83e6e9cfbddd86ba"
                 }
-            ],
-            "build-commands": [
-                "pip3 install --no-index --find-links=\"file://${PWD}\" --prefix=${FLATPAK_DEST} --no-build-isolation ."
             ]
         },
         {
             "name": "python-pyparsing",
             "buildsystem": "simple",
+            "build-commands": [
+                "pip3 install --no-index --find-links=\"file://${PWD}\" --prefix=${FLATPAK_DEST} --no-build-isolation ."
+            ],
             "sources": [
                 {
                     "type": "archive",
                     "url": "https://github.com/pyparsing/pyparsing/releases/download/pyparsing_2.4.7/pyparsing-2.4.7.tar.gz",
                     "sha512": "0b9f8f18907f65cb3af1b48ed57989e183f28d71646f2b2f820e772476f596ca15ee1a689f3042f18458206457f4683d10daa6e73dfd3ae82d5e4405882f9dd2"
                 }
-            ],
-            "build-commands": [
-                "pip3 install --no-index --find-links=\"file://${PWD}\" --prefix=${FLATPAK_DEST} --no-build-isolation ."
             ]
         },
         {
             "name": "python-svgwrite",
             "buildsystem": "simple",
+            "build-commands": [
+                "pip3 install --no-index --find-links=\"file://${PWD}\" --prefix=${FLATPAK_DEST} --no-build-isolation ."
+            ],
             "sources": [
                 {
                     "type": "git",
@@ -52,9 +55,6 @@
                     "tag": "v1.4.2",
                     "commit": "e2617741ab018956e638e18aa21827405bd8edd1"
                 }
-            ],
-            "build-commands": [
-                "pip3 install --no-index --find-links=\"file://${PWD}\" --prefix=${FLATPAK_DEST} --no-build-isolation ."
             ]
         },
         {
